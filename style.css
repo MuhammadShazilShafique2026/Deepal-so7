@@ -1,0 +1,745 @@
+.Target{
+    height: 90px;
+    
+}
+.Rows{
+    height: 50px;
+    margin-left: 1690px;
+    margin-bottom: 150px;
+}
+h3{
+    display: inline;
+    margin-left: 100px;
+    margin-top: 10px;
+}
+.Gid{
+    margin-top: -50px;
+}
+h1{
+    margin-left: 50px;
+}
+h3{
+    border: 2px solid black;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:white;
+}
+.Back{
+    height: 975px;
+}
+.hero{
+    height:100vh;
+    background:url('') center center/cover no-repeat;
+    position:relative;
+    color:#fff;
+}
+
+/* Top Center Text */
+.content{
+    position:absolute;
+    top:100px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+
+    opacity:0;
+    animation:fadeInUp 1s ease forwards;
+}
+
+.content h1{
+    font-size:56px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.content p{
+    font-size:24px;
+    color:#ddd;
+}
+
+/* Bottom Specs */
+.specs{
+    position:absolute;
+    bottom:60px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    align-items:center;
+    gap:80px;
+
+    opacity:0;
+    animation:fadeInUp 1.2s ease forwards;
+    animation-delay:.5s;
+}
+
+.spec{
+    text-align:center;
+    /* color: white; */
+}
+
+.spec h2{
+    font-size:42px;
+    font-weight:700;
+    color: white;
+}
+
+.spec span{
+    display:block;
+    margin-top:8px;
+    font-size:18px;
+    color:#ddd;
+}
+
+.btn{
+    text-decoration:none;
+    color:#fff;
+    background:rgba(0,0,0,0.6);
+    padding:18px 40px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#111;
+}
+
+/* Fade In Up Animation */
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translate(-50%, 40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translate(-50%, 0);
+    }
+}
+.deepal{
+    background-color: white;
+    color: black;
+    text-align: center;
+    /* background: fixed; */
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.price-section{
+    padding:30px;
+}
+
+h2{
+    font-size:40px;
+    margin-bottom:30px;
+    color:#222;
+}
+
+.price-container{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.box{
+    position:relative;
+    width:350px;
+    border:1px solid #333;
+    border-radius:5px;
+    padding:22px 15px;
+    background:#fff;
+    text-align: center;
+}
+
+.title{
+    position:absolute;
+    top:-14px;
+    left:12px;
+    background:#f5f5f5;
+    padding:0 8px;
+    font-size:18px;
+    color:#333;
+}
+
+.box p{
+    font-size:18px;
+    color:#222;
+    text-align: center;
+}
+
+.note{
+    margin-top:20px;
+    font-size:18px;
+    font-style:italic;
+    color:#555;
+}
+.empty{
+    color: black;
+    margin-left: 400px;
+}
+.company{
+    color: black;
+    margin-left: 400px;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.feature-section{
+    width:100%;
+    background:#f2f2f2;
+    padding:40px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:80px;
+}
+
+.left-content{
+    width:40%;
+}
+
+.left-content p{
+    font-size:20px;
+    color:#666;
+    margin-bottom:10px;
+}
+
+.left-content h2{
+    font-size:42px;
+    font-weight:700;
+    color:#111;
+}
+
+.right-content{
+    width:60%;
+}
+
+.right-content p{
+    font-size:28px;
+    line-height:1.6;
+    color:#333;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .feature-section{
+        flex-direction:column;
+        padding:30px;
+        gap:30px;
+    }
+
+    .left-content,
+    .right-content{
+        width:100%;
+    }
+
+    .left-content h2{
+        font-size:32px;
+    }
+
+    .right-content p{
+        font-size:20px;
+    }
+}
+.done{
+margin-left: 290px;
+height: 450px;
+}
+.future{
+margin-left: 290px;
+height: 450px;
+}
+.past{
+margin-left: 290px;
+height: 450px;
+}
+.pot{
+    margin-left: 400px;
+    margin-top: 80px;
+}
+/* Base Layout Setup */
+.row {
+    display: flex;
+    align-items: center;
+    background-color: #ebf1f5; /* Image ka background color */
+    padding: 40px;
+}
+
+.image-col, .content-col {
+    flex: 1;
+    padding: 20px;
+    width: 100%;
+    height: auto;
+}
+
+.image-col img {
+    width: 100%;
+    height: 70px;
+    display: block;
+}
+
+.content-col h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+}
+
+.content-col p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* --- Fade-In Up Animation --- */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeInUpAnimate 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* Delay taake text image ke thora baad smoothly aaye */
+.delay-1 {
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeInUpAnimate {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        text-align: center;
+    }
+}   
+/* Base Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ebf1f5; /* Light grey/blue background from image */
+    color: #1a1a1a;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Grid/Row Styling */
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px; /* Sections ke darmiyan gap */
+}
+
+/* Jab layout ko ultana ho (Text right side par, Image left side par) */
+.row.reverse {
+    flex-direction: row-reverse;
+}
+
+.content-col, .image-col {
+    flex: 1;
+    padding: 40px;
+}
+
+/* Text Styling */
+.content-col h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.content-col p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Image Styling */
+.image-col img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* --- Fade-In Up Animation Code --- */
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(40px); /* Element thora neeche se start hoga */
+    animation: fadeInUpAnimate 1s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* Delay classes taake image thora ruk kar aaye */
+.delay-1 {
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeInUpAnimate {
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Apni asli jagah par aa jayega */
+    }
+}
+
+/* Responsive Design (Mobile Ke Liye) */
+@media (max-width: 768px) {
+    .row, .row.reverse {
+        flex-direction: column; /* Mobile par sab ek ke neeche ek aayenge */
+    }
+    
+    .content-col, .image-col {
+        padding: 20px;
+        text-align: center;
+    }
+}
+.color{
+    text-align: center;
+    color: black;
+}
+.download{
+margin-left: 290px;
+height: 450px;
+}
+.vs code{
+margin-left: 290px;
+height: 450px;
+}
+
+.code{
+margin-left: 290px;
+height: 450px;
+}
+/* Google Font ko import kiya hai clean look ke liye */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ffffff; /* Clean white background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container Layout */
+.yacht-section {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px; /* Left aur Right side ke beech ka gap */
+    padding: 40px 20px;
+}
+
+/* Left Content Styles */
+.left-content {
+    flex: 1;
+}
+
+.sub-heading {
+    font-size: 14px;
+    color: #777777; /* Light grey color for "Interior" */
+    text-transform: capitalize;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.main-heading {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111111;
+    line-height: 1.3;
+}
+
+/* Right Content Styles */
+.right-content {
+    flex: 1.2; /* Right side ko thoda zyada space diya hai */
+}
+
+.description {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* --- Fade-In Up Animation --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px); /* Text thoda neeche se shuru hoga */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Apni asli jagah par aa jayega */
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 1s ease-out forwards; /* 1 second ki smooth animation */
+}
+
+/* Responsive Design (Mobile ke liye) */
+@media (max-width: 768px) {
+    .yacht-section {
+        flex-direction: column; /* Mobile par upar neeche ho jayega */
+        gap: 20px;
+    }
+}
+/* Google Font for premium tech/automotive look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* Light grey/blue premium background */
+    color: #111111;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+/* Premium typography ke liye Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* Premium light background */
+    color: #111111;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.features-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px; /* Dono rows ke beech halki si boundary line look ke liye */
+    background-color: #e0e0e0; /* Divides the rows cleanly */
+}
+
+/* Feature Row Layout - Dono rows ko left-to-right set karega */
+.feature-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Left side 50% image, Right side 50% text */
+    align-items: center;
+    background-color: #f4f6f9; 
+}
+
+/* Image Wrapper */
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Text Wrapper */
+.feature-text {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Gray sub-heading (Seat, Steering) */
+.sub-heading {
+    font-size: 14px;
+    color: #888888;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.feature-text h2 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    color: #111111;
+}
+
+.feature-text p {
+    font-size: 15px;
+    color: #444444;
+    line-height: 1.6;
+}
+
+/* --- Smooth Fade-In Up Animation --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    opacity: 0; /* Animation shuru hone tak hidden rahega */
+    animation: fadeInUp 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* Dusri row thoda thair kar load hogi scroll par behtareen lagne ke liye */
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+/* --- Responsive Design (Mobile devices ke liye) --- */
+@media (max-width: 768px) {
+    .feature-row {
+        grid-template-columns: 1fr; /* Mobile par single column ho jayega */
+    }
+
+    .feature-text {
+        padding: 40px 20px;
+    }
+}
+h4{
+    color: black;
+    text-align: center;
+}
+/* Clean aur modern look ke liye Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #ffffff; /* Clean white background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Layout Grid/Flex */
+.cabin-section {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px; /* Dono text blocks ke beech ka faasla */
+    padding: 40px 20px;
+}
+
+/* Left Content Side */
+.left-content {
+    flex: 1;
+}
+
+.sub-heading {
+    font-size: 14px;
+    color: #666666; /* Muted grey for sub-heading */
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.main-heading {
+    font-size: 26px;
+    font-weight: 700;
+    color: #111111;
+    line-height: 1.3;
+}
+
+/* Right Content Side */
+.right-content {
+    flex: 1.3; /* Right paragraph ko thoda zyada horizontal space diya hai */
+}
+
+.description {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* --- Fade-In Up Animation --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px); /* Text neechay se start hoga */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Normal position */
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 1s cubic-bezier(0.25, 1, 0.5, 1) forwards; /* Smooth animation effect */
+}
+
+/* Responsive Design (Mobile view) */
+@media (max-width: 768px) {
+    .cabin-section {
+        flex-direction: column; /* Mobile par upar aur neeche stack ho jayega */
+        gap: 20px;
+    }
+}
